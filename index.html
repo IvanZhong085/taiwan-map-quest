@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#bcebf6">
+<title>台灣地圖大冒險</title>
+<meta name="description" content="在台灣地圖上點選縣市、鄉鎮、湖泊、溪流與水庫，從所有地名按鈕中選出答案。">
+<link rel="preload" href="bold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css?v=2">
+</head>
+<body>
+<header>
+  <div class="bar">
+    <h1><img src="logo.svg" alt="">台灣地圖<span>大冒險</span></h1>
+    <nav id="tabs" aria-label="練習主題"></nav>
+    <div class="tools">
+      <button id="sound" aria-label="關閉音效"></button>
+      <button id="help" aria-label="遊戲說明"></button>
+    </div>
+  </div>
+</header>
+<main>
+  <div class="sky" aria-hidden="true">
+    <i class="cloud c1"></i><i class="cloud c2"></i><i class="cloud c3"></i><i class="cloud c4"></i>
+  </div>
+  <div class="world">
+    <div class="mapArea">
+      <div class="hud">
+        <div class="progress">
+          <img src="star.svg" alt="">
+          <div class="progressBody"><div class="stats"><span id="tally">填答進度</span><strong><b id="count">0</b> / <span id="total">22</span></strong></div>
+          <div class="track"><div id="fill"></div></div></div>
+          <button id="restart" title="重新開始" aria-label="重新開始"></button>
+        </div>
+        <label id="local" hidden><select aria-label="選擇縣市" id="region"></select></label>
+      </div>
+      <img src="compass.svg" class="compass" aria-hidden="true" alt="">
+      <div class="art" aria-hidden="true"><img class="boat" src="boat.svg" alt=""><img class="whale" src="whale.svg" alt=""></div>
+      <svg id="map" xmlns="http://www.w3.org/2000/svg" role="group" aria-label="台灣填空地圖">
+        <g id="scene"></g>
+        <g id="tags"></g>
+      </svg>
+      <div class="zoom">
+        <div><button aria-label="放大" id="plus"></button><button aria-label="縮小" id="minus"></button></div>
+        <button aria-label="地圖回到原位" title="地圖回到原位" id="fit"></button>
+      </div>
+      <div id="notice" role="status" hidden></div>
+    </div>
+    <aside>
+      <img class="bear" src="bear.svg" alt="">
+      <section class="game">
+        <div id="grading" role="group" aria-label="選擇批改方式">
+          <button id="batch">整張批改</button>
+          <button id="single">逐題批改</button>
+        </div>
+        <div id="question">
+          <div class="prompt"><h2 id="ask">這是哪個縣市？</h2>
+            <p id="guide" role="status">點選地名，填入問號的位置</p>
+          </div>
+          <div id="options" role="group" aria-labelledby="ask"></div>
+          <button id="submit" class="primary" hidden>送出批改</button>
+          <div class="actions">
+            <button id="hint">提示</button><span></span><button id="skip">跳過</button>
+          </div>
+        </div>
+        <div id="summary" hidden></div>
+      </section>
+    </aside>
+  </div>
+</main>
+<dialog id="dialog" aria-labelledby="dlgTitle">
+  <form method="dialog"><button class="close" aria-label="關閉"></button></form>
+  <h2 id="dlgTitle"></h2><div id="dlgContent"></div>
+</dialog>
+<script src="game.js?v=2" defer></script>
+</body>
+</html>

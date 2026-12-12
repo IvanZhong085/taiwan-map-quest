@@ -1,0 +1,16 @@
+{
+  "notice": "河川只畫出代表性河段，湖泊與水庫以圓點標示大致位置。日月潭原本是天然湖，後來築壩擴大，現在也有水庫功能，遊戲列入湖泊。",
+  "credit": "本遊戲使用經濟部水利署的「河川河道」「河川支流」及環境部的「水庫水質監測點基本資料」，依政府資料開放授權條款第 1 版提供。資料於 2026 年 12 月 12 日取得，已選取及簡化。",
+  "license": "https://data.gov.tw/license",
+  "links": [
+    ["經濟部水利署｜河川河道", "https://data.gov.tw/dataset/25781"],
+    ["經濟部水利署｜河川支流", "https://data.gov.tw/dataset/25780"],
+    ["環境部｜水庫水質監測點基本資料", "https://data.gov.tw/dataset/6395"],
+    ["臺灣地景保育網｜日月潭", "https://landscape.forest.gov.tw/Front/land_search/Landscape.aspx?Sn=178&id=kVsq7hIIvoI%3D"],
+    ["臺灣地景保育網｜翠峰湖", "https://landscape.forest.gov.tw/Front/land_search/Landscape.aspx?Sn=316&id=kVsq7hIIvoI%3D"],
+    ["臺灣地景保育網｜鯉魚潭", "https://landscape.forest.gov.tw/Front/land_search/Landscape.aspx?Sn=290&id=kVsq7hIIvoI%3D"],
+    ["臺灣地景保育網｜嘉明湖", "https://landscape.forest.gov.tw/Front/land_search/Landscape.aspx?Sn=253&id=kVsq7hIIvoI%3D"],
+    ["臺灣國家公園主題網｜夢幻湖", "https://www.taiwan.nps.gov.tw/home/zh-tw/wetlands/21740.html"],
+    ["大鵬灣國家風景區｜龍鑾潭", "https://www.dbnsa.gov.tw/attraction/AttractionPage?a=230"]
+  ]
+}
